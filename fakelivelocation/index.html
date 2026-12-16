@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Live Location for Android</title>
+<meta name="description" content="Set a mock GPS location on your Android phone to test apps that use location.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #12141F; color: #E8EAFF; font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 620px; margin: 0 auto; padding: 72px 24px 48px; }
+  .icon { width: 96px; height: 96px; display: block; border-radius: 22px; }
+  h1 { font-size: 36px; line-height: 1.15; margin: 24px 0 12px; }
+  h2 { font-size: 20px; margin: 48px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .muted { color: #9EA8D8; }
+  a { color: #9DB8FF; }
+  .button { display: inline-block; margin-top: 12px; padding: 12px 22px; border-radius: 10px; background: #3F51B5; color: #fff; font-weight: 600; text-decoration: none; }
+  .button:hover { background: #4C5FC7; }
+  a:focus-visible { outline: 2px solid #E8EAFF; outline-offset: 3px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #333558; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>Fake Live Location</h1>
+  <p class="muted">Pick a place on the map and your Android phone reports it as its GPS location. Useful for testing apps that depend on where you are.</p>
+  <a class="button" href="https://play.google.com/store/apps/details?id=com.technoviral.fakelivelocation">Get it on Google Play</a>
+
+  <h2>Setting it up</h2>
+  <ol>
+    <li>Turn on Developer options on your phone.</li>
+    <li>Open “Select mock location app” and choose Fake Live Location.</li>
+    <li>Pick a place in the app and tap Start.</li>
+  </ol>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>It uses Android’s own mock location setting, so root isn’t needed.</li>
+    <li>Other apps can tell when a location is mocked, and some won’t accept it.</li>
+    <li>Tap Stop to go back to your real location.</li>
+  </ul>
+
+  <footer><a href="https://sites.google.com/view/fake-live-location">Privacy policy</a></footer>
+</main>
+</body>
+</html>
